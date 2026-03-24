@@ -1,0 +1,8 @@
+torch>=2.0.1
+diffusers>=0.21.0
+transformers>=4.30.0
+accelerate>=0.21.0
+xformers>=0.0.20
+ftfy
+scipy
+bitsandbytes

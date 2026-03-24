@@ -1,0 +1,10 @@
+# Chặn dữ liệu nặng
+data/Images/
+data/*.txt
+# Chặn model và checkpoint
+*.safetensors
+*.ckpt
+checkpoint-*/
+# Chặn môi trường ảo
+venv/
+__pycache__/
